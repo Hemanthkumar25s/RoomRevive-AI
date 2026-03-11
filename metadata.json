@@ -1,0 +1,5 @@
+{
+  "name": "RoomRevive AI",
+  "description": "AI-powered room organization and decluttering suggestions from your photos.",
+  "requestFramePermissions": ["camera"]
+}
